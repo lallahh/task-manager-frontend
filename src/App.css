@@ -1,0 +1,121 @@
+/* Whole app background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffe6f0; /* soft pastel pink */
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #ff99cc; /* medium pink */
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar h2 {
+  margin: 0;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Page layout */
+.page {
+  padding: 20px;
+}
+
+/* Headings */
+h1,
+h2 {
+  color: #cc0066; /* strong pink */
+}
+
+/* Task cards */
+.card {
+  background: white;
+  border: 1px solid #ff99cc; /* pink border */
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 2px 2px 6px rgba(255, 153, 204, 0.3);
+}
+
+/* Form inputs */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ff99cc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* General button styling */
+button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Add Task button */
+button[type="submit"] {
+  background-color: #ff66b2; /* bright pink */
+  color: white;
+}
+
+/* Mark Complete button */
+.card button:first-of-type {
+  background-color: #ffccff; /* pale pink */
+  color: #660066; /* deep purple */
+}
+
+/* Delete button */
+.card button:last-of-type {
+  background-color: #ff3399; /* hot pink */
+  color: white;
+}
+
+/* Details link */
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #cc0066;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar a {
+    display: block;
+    margin: 10px 0;
+  }
+}

@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #ffc0cb);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(255, 105, 180, 0.2);
+    padding: 32px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #d63384;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #888;
+    margin-bottom: 32px;
+    font-size: 14px;
+}
+
+/* Progress */
+.progress-section {
+    background: #fff0f6;
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 32px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.progress-bar-container {
+    background: #ffe0ef;
+    height: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    background: linear-gradient(90deg, #ff69b4, #ff1493);
+    height: 100%;
+    width: 0%;
+    transition: 0.3s ease;
+}
+
+.progress-percentage {
+    text-align: right;
+    font-weight: bold;
+    color: #d63384;
+    margin-top: 8px;
+}
+
+/* Tasks */
+.tasks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-row {
+    background: #fff0f7;
+    border: 1px solid #ffd6e8;
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.2s;
+}
+
+.task-row:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255, 105, 180, 0.2);
+}
+
+.task-number {
+    font-weight: bold;
+    color: #ff69b4;
+    width: 30px;
+}
+
+.task-name {
+    font-weight: 500;
+}
+
+.task-row.completed .task-name {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.task-category {
+    background: #ffe0ef;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.delete-btn {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: #ff4d6d;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    color: #c9184a;
+}
